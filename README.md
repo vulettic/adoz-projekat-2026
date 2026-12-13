@@ -1,7 +1,9 @@
 # Projektni zadatak 2026: uklanjanje šuma iz audio signala
 
 **Predmet:** Algoritmi digitalne obrade zvuka (ADOZ)
+
 **Student:** Aleksa Vuletić, RA192/2023
+
 **Signal:** [`9.wav`](9.wav)
 
 ---
@@ -102,7 +104,7 @@ Mašina i sinus od 300Hz nalaze se van opsega [f1, f2], tako da će ih band-pass
 
 ## 3. Zadatak 2: FIR filter sa 35 koeficijenata
 
-### 3.1 Dizajn u pyFDA.
+### 3.1 Dizajn u pyFDA
 
 FIR filter predstavlja **band-pass** sa ivicama na f1 i f2. Podešavanja u pyFDA:
 
@@ -117,8 +119,8 @@ FIR filter predstavlja **band-pass** sa ivicama na f1 i f2. Podešavanja u pyFDA
 
 Dodatne informacije za ovu metodu:
 
-- Metoda prozorne funkcije kreće od idealnog impulsnog odziva, seče ga na N odbiraka i množi ga sa prozorom. Metoda rectangular window bi ga jednostavno zarubio.
-- U pyFDA, F_C je ** tačka od -6dB** (pola amplitude), ne -3dB.
+- Metoda prozorne funkcije kreće od idealnog impulsnog odziva, seče ga na N odbiraka i množi ga sa prozorom. Kod pravougaonog prozora on se jednostavno odseca.
+- U pyFDA, F_C je **tačka od -6dB** (pola amplitude), ne -3dB.
 - pyFDA normalizuje koeficijente da bi pojačanje bilo tačno 1 (0 dB) u centru propusnog opsega (8,875kHz).
 ### 3.2 Kvantizacija i export
 
