@@ -1,0 +1,7 @@
+.venv/
+kod/build/
+*.pdf
+BELESKE_ZA_DOKUMENTACIJU.md
+REPORT_DRAFT_EN*.md
+dodatne_instrukcije.txt
+.directory
